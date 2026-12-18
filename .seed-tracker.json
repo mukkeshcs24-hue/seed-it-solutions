@@ -1,5 +1,6 @@
 {
-  "version": 1,
+  "version": "2.0.0",
+  "lastSynced": "2026-12-18T04:00:17.904Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -78,8 +79,26 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.8-read-and-print-message",
       "lastSolvedAt": "2026-12-16T10:23:30.233Z"
+    },
+    "Q0.7": {
+      "questionId": "Q0.7",
+      "title": "Print Float with 3 Decimals",
+      "slug": "basic-level-0-datatypes-7",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.7-print-float-with-3-decimals",
+      "languages": [
+        "python3"
+      ],
+      "lastSolvedAt": "2026-12-18T04:00:17.904Z"
     }
   },
-  "projects": [],
-  "lastSynced": "2026-12-16T10:23:30.233Z"
+  "projects": []
 }
