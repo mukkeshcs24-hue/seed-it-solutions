@@ -270,8 +270,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.45-check-vowel-or-consonant",
       "lastSolvedAt": "2026-12-18T14:57:57.490Z"
+    },
+    "Q0.15": {
+      "questionId": "Q0.15",
+      "title": "Float to Integer Truncation",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.15-float-to-integer-truncation",
+      "lastSolvedAt": "2026-12-18T15:30:08.657Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T14:57:57.490Z"
+  "lastSynced": "2026-12-18T15:30:08.657Z"
 }
