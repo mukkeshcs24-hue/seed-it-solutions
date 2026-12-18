@@ -19,10 +19,10 @@ import sys
 
 def main():
     n=int(input())
-    if n% 2==0:
+    if(n%2==0):
         print("Even")
     else:
-        print("Odd")
+        print("Odd")    
     pass
 
 if __name__ == '__main__':
