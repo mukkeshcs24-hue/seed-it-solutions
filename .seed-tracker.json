@@ -283,8 +283,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.15-float-to-integer-truncation",
       "lastSolvedAt": "2026-12-18T15:30:08.657Z"
+    },
+    "Q0.14": {
+      "questionId": "Q0.14",
+      "title": "ASCII Code to Character",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.14-ascii-code-to-character",
+      "lastSolvedAt": "2026-12-21T12:38:46.640Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T15:30:08.657Z"
+  "lastSynced": "2026-12-21T12:38:46.640Z"
 }
