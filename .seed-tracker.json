@@ -387,8 +387,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.177-print-first-and-last-digits-of-a-number",
       "lastSolvedAt": "2026-12-25T13:06:00.932Z"
+    },
+    "Q0.183": {
+      "questionId": "Q0.183",
+      "title": "Swap Halves of Phone Number",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.183-swap-halves-of-phone-number",
+      "lastSolvedAt": "2026-12-25T13:06:09.287Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-25T13:06:00.932Z"
+  "lastSynced": "2026-12-25T13:06:09.287Z"
 }
