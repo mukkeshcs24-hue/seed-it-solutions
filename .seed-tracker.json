@@ -374,8 +374,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.179-frequency-of-each-digit-in-a-number",
       "lastSolvedAt": "2026-12-25T13:05:55.145Z"
+    },
+    "Q0.177": {
+      "questionId": "Q0.177",
+      "title": "Print First and Last Digits of a Number",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.177-print-first-and-last-digits-of-a-number",
+      "lastSolvedAt": "2026-12-25T13:06:00.932Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-25T13:05:55.145Z"
+  "lastSynced": "2026-12-25T13:06:00.932Z"
 }
