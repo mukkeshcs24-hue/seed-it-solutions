@@ -478,8 +478,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.227-reverse-second-half-of-array",
       "lastSolvedAt": "2026-12-31T15:17:35.969Z"
+    },
+    "Q0.269": {
+      "questionId": "Q0.269",
+      "title": "Most Frequent Character in String",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.269-most-frequent-character-in-string",
+      "lastSolvedAt": "2026-12-31T15:17:40.158Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-31T15:17:35.969Z"
+  "lastSynced": "2026-12-31T15:17:40.158Z"
 }
